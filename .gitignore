@@ -1,0 +1,6 @@
+.venv/
+.env
+models/
+check_search.py
+frontend.py
+__pycache__/
